@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="CMHC Hall">
+  <rect width="32" height="32" rx="7" fill="#003466"/>
+  <rect x="4" y="5" width="24" height="6" rx="1" fill="#FFC72C"/>
+  <rect x="5" y="11" width="5" height="16" fill="#FFC72C"/>
+  <rect x="22" y="11" width="5" height="16" fill="#FFC72C"/>
+  <path d="M11 17.5h10l2.2 8.5H8.8z" fill="#F6F1E6"/>
+  <rect x="12.2" y="15.2" width="7.6" height="2.6" fill="#6B4228"/>
+</svg>
